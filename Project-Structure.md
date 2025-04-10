@@ -104,8 +104,8 @@ your-bot-repo/
 
 ### ✅ Next Steps
 
-- [[Commands Overview](https://github.com/your-username/your-bot-repo/wiki/Commands-Overview)](https://github.com/your-username/your-bot-repo/wiki/Commands-Overview)
-- [[Extending the Bot](https://github.com/your-username/your-bot-repo/wiki/Extending-the-Bot)](https://github.com/your-username/your-bot-repo/wiki/Extending-the-Bot)
+- [[Commands Overview](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Commands-Overview)
+
 
 ---
 
