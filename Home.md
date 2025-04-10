@@ -97,4 +97,3 @@ YourBot#1234 is now connected.
 
 ---
 
-¿Quieres que te genere la siguiente página (`Project Structure`) también? Te la dejo lista para copiar y pegar.
