@@ -134,7 +134,7 @@ The bot will pick a random roast from the list and send it to the mentioned user
 
 ### ✅ Next Steps
 
-- [[Project Structure](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Project-Structure)
+- [Project Structure](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Project-Structure)
 
 ---
 
