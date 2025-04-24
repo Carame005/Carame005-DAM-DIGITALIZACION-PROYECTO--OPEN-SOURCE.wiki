@@ -12,13 +12,13 @@ Before you begin, make sure you have the following installed:
 
 - Python **3.10+**
 - Git (optional, but recommended)
-- A Discord bot token ([[how to get one](https://discordpy.readthedocs.io/en/stable/discord.html)](https://discordpy.readthedocs.io/en/stable/discord.html))
+- A Discord bot token [how to get one](https://discordpy.readthedocs.io/en/stable/discord.html)
 
 ---
 
 ### 🧪 Optional (but useful)
 
-- [[Visual Studio Code](https://code.visualstudio.com/)](https://code.visualstudio.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
 - A virtual environment tool like `venv`, `virtualenv`, or `poetry`
 
 ---
