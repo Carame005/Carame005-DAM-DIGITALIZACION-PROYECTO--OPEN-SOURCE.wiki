@@ -92,8 +92,8 @@ YourBot#1234 is now connected.
 
 ### ✅ Next Steps
 
-- [[Project Structure](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Project-Structure)
-- [[Commands Overview](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Commands-Overview)
+- [Project Structure](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Project-Structure)
+- [Commands Overview](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Commands-Overview)
 
 ---
 
