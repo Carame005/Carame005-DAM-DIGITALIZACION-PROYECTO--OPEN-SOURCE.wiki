@@ -104,7 +104,7 @@ your-bot-repo/
 
 ### ✅ Next Steps
 
-- [[Commands Overview](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Commands-Overview)
+- [Commands Overview](https://github.com/Carame005/Carame005-DAM-DIGITALIZACION-PROYECTO--OPEN-SOURCE/wiki/Commands-Overview)
 
 
 ---
