@@ -4,6 +4,8 @@
 
 Welcome to the developer documentation for the Discord bot! This guide will help you set up the project locally so you can contribute or customize it.
 
+If you want a short description about the process of the bot you can visit my DevLog [here](https://www.linkedin.com/pulse/devlog-proyecto-bot-caram%C3%A9-cerero-carlos-nn9se)
+
 ---
 
 ### 📋 Requirements
